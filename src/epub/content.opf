@@ -40,7 +40,7 @@
 		<meta id="collection-1" property="belongs-to-collection">Voyages Extraordinaires</meta>
 		<meta property="collection-type" refines="#collection-1">series</meta>
 		<meta property="group-position" refines="#collection-1">2</meta>
-		<dc:abstract>A mysterious captain assembles a ship and crew for a secret and dangerous voyage.</dc:abstract>
+		<meta property="schema:abstract">A mysterious captain assembles a ship and crew for a secret and dangerous voyage.</meta>
 		<dc:description>
 			&lt;p&gt;A letter from a sea captain, signed only with cryptic initials, directs an experienced sailor to built and outfit a ship, and to assemble a crew to sail on a dangerous adventure. The voyage starts towards a northerly destination with, as far as anyone knows, no captain aboard. After some time at sea, the captain finally appears and announces his identity, and his plan to sail to the North Pole. The crew faces dangers and hardship as they fight their way through the icy seas, while the captain single-mindedly drives them to find a passage ever farther north. In his usual style, &lt;a href="https://standardebooks.org/ebooks/jules-verne"&gt;Verne&lt;/a&gt; includes lots of history and scientific explanations in the story.&lt;/p&gt;
 			&lt;p&gt;&lt;i&gt;The Adventures of Captain Hatteras&lt;/i&gt; was first published in 1864 under the title &lt;i lang="fr"&gt;Voyages et aventures du capitaine Hatteras&lt;/i&gt;. The polar regions were not completely explored at this time. Verne speculated that the North Pole would be reachable by sea, and with the story set in 1861, it would be almost another fifty years before an explorer reached the pole.&lt;/p&gt;
